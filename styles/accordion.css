@@ -103,8 +103,24 @@
   flex-direction: column;
 }
 
+.experience-list {
+  margin: 0;
+  padding-left: 1.5rem;
+  color: #505050;
+  font-size: 11pt;
+}
+
+.experience-list li {
+  margin-bottom: 0.5rem;
+}
+
+.experience-list li:last-child {
+  margin-bottom: 0;
+}
+
 @media only screen and (max-width: 1000px) {
-  .collapsible-item-label {
+  .collapsible-item-label,
+  .experience-entry-cnt {
     height: 12rem;
   }
 
@@ -144,7 +160,8 @@
     justify-content: center;
   }
 
-  .collapsible-item-content p {
+  .collapsible-item-content p,
+  .experience-list {
     font-size: 20pt;
   }
 

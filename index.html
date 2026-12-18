@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
+  <meta charset="UTF-8">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="./styles/styles.css">
@@ -8,7 +9,7 @@
   <link rel="stylesheet" href="./styles/flip-card.css">
   <link rel="stylesheet" href="./styles/carousel.css">
   <link rel="stylesheet" href="./styles/menu.css">
-  <script async type="text/javascript" src="./scripts/flip-card.js"></script>
+  <script defer type="text/javascript" src="./scripts/flip-card.js"></script>
   <script defer src="./scripts/carousel.js"></script>
   <script src="./scripts/read-more.js"></script>
   <script defer src="./scripts/menu.js"></script>
@@ -93,7 +94,7 @@
     <div id="about-me" class="section-box">
       <h1 class="section-title">About me</h1>
       <div class="p-cnt">
-        <p>I am fascinated by technology and have always loved logic problems, so pursuing Computer Science was a natural choice for me. Now, as a Software Engineer, I get to apply this type of logic to build meaningful applications, always seeking for more knowledge to enhance the quality and impact of my code.</p>
+        <p>I am fascinated by technology and have always loved logic problems, so pursuing Computer Science was a natural choice for me. Now, as a Software Engineer with hands-on software development experience since 2020, spanning industry roles, applied research, and full-stack app development, I apply this logic to build meaningful applications while continuously raising the quality and impact of my code.</p>
         <p class="more">I always loved logic problems, they require a rationalization process that 
           is very rewarding when you come up with a solution. 
           For that, math was my favorite subject at school, and I am really 
@@ -111,17 +112,23 @@
           I fell in love with Computer Science.
         </p>
         <p class="more">
-          Now in college, I realized that I was right about my choice. 
-          Throughout the course I learned how computers work, 
-          from their electric circuits to a high-level programming language. 
-          In 2023, I was selected to participate in a one-year 
-          Fellowship program with a company called Plank, where 
-          I had the opportunity to apply my knowledge in real products 
-          for startups in Silicon Valley, and learned how to effectively 
-          build various types of applications, including elements from backend, 
-          frontend and infrastructure. I am now looking forward to continuing my 
-          learning journey and working on new projects to make even more impact 
-          with my code.
+          In college, I realized that I was right about my choice. Throughout the 
+          course, I combined academic depth (from electric circuits to high-level 
+          languages) with consistent, practical software engineering work, dedicating 
+          full-time-equivalent effort across university engineering teams, applied 
+          research, personal apps, and industry roles. In 2023, I was selected to 
+          participate in a one-year Fellowship program with a company called Plank, 
+          where I applied my knowledge to real products for startups in Silicon 
+          Valley, building across backend, frontend, and infrastructure.
+        </p>
+        <p class="more">
+          Since graduating in Computer Science from UFMG, I have built full-stack 
+          AI applications at Valle-AI, completed a Software Engineering internship 
+          at Google, and worked on distributed full-stack systems for AI self-checkout 
+          at Mashgin. Today, I work as a Senior Software Engineer contracted 
+          through Guidance for CIAL Dun &amp; Bradstreet while pursuing a Master of 
+          Science in Computer Science at UFMG, focused on Software Engineering 
+          research.
         </p>
       </div>
       <button class="bio-btn" onclick="switchReadMore()" id="myBtn">View full bio</button>
@@ -131,29 +138,141 @@
 
       <div class="collapsible-accordion">
         <div class="collapsible-item">
+          <input type="checkbox" id="tab9" class="accordion-input">
+          <label class="collapsible-item-label" for="tab9">
+            <div class="experience-entry-desc">
+              <img class="experience-entry-img" src="./public/guidance-experts.jpeg" alt="Guidance Experts" />
+              <div class="experience-desc-div">
+                <h1 class="experience-h1">Senior Software Engineer</h1>
+                <h2 class="experience-h2">Guidance / CIAL Dun &amp; Bradstreet &nbsp;•&nbsp; Contract</h2>
+                <h3 class="experience-h3">Oct 2026 - Present</h3>
+              </div>
+            </div>
+          </label>
+          <div class="collapsible-item-content">
+            <ul class="experience-list">
+              <li>Contracted through Guidance, working directly for their client CIAL Dun &amp; Bradstreet.</li>
+              <li>Tackled incidents on their C360 platform (which allows clients to generate workflows for automating decisions when analyzing companies), successfully resolving dozens of them.</li>
+              <li>Implemented a benchmark for workflow performance, evaluating capacity in terms of steps per minute.</li>
+              <li>Worked with spec-driven development using Claude Code.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="collapsible-accordion">
+        <div class="collapsible-item">
+          <input type="checkbox" id="tab6" class="accordion-input">
+          <label class="collapsible-item-label" for="tab6">
+            <div class="experience-entry-desc">
+              <img class="experience-entry-img" src="./public/mashgin.jpeg" alt="Mashgin" />
+              <div class="experience-desc-div">
+                <h1 class="experience-h1">Software Engineer</h1>
+                <h2 class="experience-h2">Mashgin &nbsp;•&nbsp; Full-time</h2>
+                <h3 class="experience-h3">1 year 7 months &nbsp;•&nbsp; Feb 2025 - Aug 2026</h3>
+              </div>
+            </div>
+          </label>
+          <div class="collapsible-item-content">
+            <ul class="experience-list">
+              <li>Developed distributed full-stack systems for AI self-checkout, leveraging Python (RPC/REST), MySQL, and Vue.js across thousands of global stores.</li>
+              <li>Spearheaded agentic AI development using Claude Code and prompt engineering, optimizing harnesses and multi-tasking worktrees to increase engineering productivity.</li>
+              <li>Managed on-call reliability for mission-critical services; implemented robust observability with Prometheus, Grafana, and automated PagerDuty/Slack alerting to resolve outages.</li>
+              <li>Engineered an automated triage system using AI to classify transaction issues, drastically reducing resolution time.</li>
+              <li>Automated mass payment provider migrations for 1000+ stores and resolved 10,000+ data configuration inconsistencies.</li>
+              <li>Optimized payment integrations, achieving up to 2x reduction in API requests, and launched key platform features including charity round-ups and partial payment support.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="collapsible-accordion">
+        <div class="collapsible-item">
+          <input type="checkbox" id="tab7" class="accordion-input">
+          <label class="collapsible-item-label" for="tab7">
+            <div class="experience-entry-desc">
+              <img class="experience-entry-img" src="./public/google.jpeg" alt="Google" />
+              <div class="experience-desc-div">
+                <h1 class="experience-h1">Software Engineer Intern</h1>
+                <h2 class="experience-h2">Google &nbsp;•&nbsp; Internship</h2>
+                <h3 class="experience-h3">4 months &nbsp;•&nbsp; Sep 2024 - Dec 2024</h3>
+              </div>
+            </div>
+          </label>
+          <div class="collapsible-item-content">
+            <ul class="experience-list">
+              <li>Delivered a 3-month SWE+ life cycle project, managing end-to-end development from design to production.</li>
+              <li>Executed back-end development in TypeScript, Java, and Kotlin; implemented comprehensive unit/integration tests, A/B experiments, and feature launches.</li>
+              <li>Received a return offer from Google following the internship.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="collapsible-accordion">
+        <div class="collapsible-item">
+          <input type="checkbox" id="tab8" class="accordion-input">
+          <label class="collapsible-item-label" for="tab8">
+            <div class="experience-entry-desc">
+              <img class="experience-entry-img" src="./public/valle-ai.jpeg" alt="Valle-AI" />
+              <div class="experience-desc-div">
+                <h1 class="experience-h1">Software Engineer</h1>
+                <h2 class="experience-h2">Valle-AI &nbsp;•&nbsp; Full-time</h2>
+                <h3 class="experience-h3">4 months &nbsp;•&nbsp; May 2024 - Aug 2024</h3>
+              </div>
+            </div>
+          </label>
+          <div class="collapsible-item-content">
+            <ul class="experience-list">
+              <li>Led full-stack AI architecture for high-profile clients, integrating LLMs (GPT, Llama, DALL-E) via Node.js, Express, TypeScript, React, and MongoDB.</li>
+              <li>Developed/launched custom AI applications (Android/iOS) using React Native, including messaging platform integrations (WhatsApp/Instagram).</li>
+              <li>Implemented Stripe payment/subscription infrastructure and fine-tuned LLMs with high-quality datasets for client-specific performance demands.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="collapsible-accordion">
+        <div class="collapsible-item">
+          <input type="checkbox" id="tab10" class="accordion-input">
+          <label class="collapsible-item-label" for="tab10">
+            <div class="experience-entry-desc">
+              <img class="experience-entry-img" src="./public/dcc.jpeg" alt="DCC - UFMG" />
+              <div class="experience-desc-div">
+                <h1 class="experience-h1">Undergraduate Researcher</h1>
+                <h2 class="experience-h2">Public Ministry (MG) / DCC - UFMG &nbsp;•&nbsp; Research</h2>
+                <h3 class="experience-h3">1 year 6 months &nbsp;•&nbsp; Apr 2023 - Sep 2024</h3>
+              </div>
+            </div>
+          </label>
+          <div class="collapsible-item-content">
+            <p>
+              Built neural models and containerized APIs (Python, FastAPI, TensorFlow) to detect sensitive info on consumer sites.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="collapsible-accordion">
+        <div class="collapsible-item">
           <input type="checkbox" id="tab1" class="accordion-input">
           <label class="collapsible-item-label" for="tab1">
             <div class="experience-entry-desc">
               <img class="experience-entry-img" src="./public/plank.jpeg" />
               <div class="experience-desc-div">
                 <h1 class="experience-h1">Software Engineer</h1>
-                <h2 class="experience-h2">Internship</h2>
+                <h2 class="experience-h2">Plank &nbsp;•&nbsp; Internship</h2>
                 <h3 class="experience-h3">1 year &nbsp;•&nbsp; Apr 2023 - Mar 2024</h3>
               </div>
             </div>
           </label>
           <div class="collapsible-item-content">
-            <div class="p-cnt">
-              <p>
-                Each fellowship cohort learns and collaborates closely as a team, working in-person from one of our Plank centers, under the direct supervision and mentorship of Plank’s senior engineers throughout the the fellowship.
-              </p>
-              <p>
-                The first 2 months of the fellowship involves intensive training in the cutting-edge languages, frameworks, services, and methodologies.
-              </p>
-              <p>
-                The training period is followed by 10 months of working directly with Plank’s commercial partners on real world projects, interacting with senior executives and industry leaders from around the world, and getting a front row seat to how fast growing companies build amazing products.
-              </p>
-            </div>
+            <ul class="experience-list">
+              <li>Developed backend/frontend solutions (Node.js, React, GraphQL, React Native) for US startups, including high-traffic platform Perry and Web3 startup Fountain.</li>
+              <li>Applied SOLID principles, design patterns, and clean architecture while maintaining test coverage with Jest and Cypress.</li>
+              <li>Integrated cloud infrastructure (AWS Lambda, S3) and managed CI/CD pipelines with GitHub Actions.</li>
+              <li>Collaborated cross-functionally with international stakeholders to refactor legacy data processors and build scalable UI components.</li>
+            </ul>
           </div>
         </div>
       </div>
@@ -165,9 +284,9 @@
             <div class="experience-entry-desc">
               <img class="experience-entry-img" src="./public/dcc.jpeg" />
               <div class="experience-desc-div">
-                <h1 class="experience-h1">Undergraduate Reseracher</h1>
-                <h2 class="experience-h2">Apprenticeship</h2>
-                <h3 class="experience-h3">5 months &nbsp;•&nbsp; Dez 2022 - Abr 2023</h3>
+                <h1 class="experience-h1">Undergraduate Researcher</h1>
+                <h2 class="experience-h2">DCC - UFMG &nbsp;•&nbsp; Apprenticeship</h2>
+                <h3 class="experience-h3">5 months &nbsp;•&nbsp; Dec 2022 - Apr 2023</h3>
               </div>
             </div>
           </label>
@@ -186,8 +305,8 @@
             <div class="experience-entry-desc">
               <img class="experience-entry-img" src="./public/dcc.jpeg" />
               <div class="experience-desc-div">
-                <h1 class="experience-h1">Undergraduate Reseracher</h1>
-                <h2 class="experience-h2">Apprenticeship</h2>
+                <h1 class="experience-h1">Undergraduate Researcher</h1>
+                <h2 class="experience-h2">DCC - UFMG &nbsp;•&nbsp; Apprenticeship</h2>
                 <h3 class="experience-h3">1 year 5 months &nbsp;•&nbsp; Jun 2021 - Oct 2022</h3>
               </div>
             </div>
@@ -213,7 +332,7 @@
               <img class="experience-entry-img" src="./public/ijunior.jpeg" />
               <div class="experience-desc-div">
                 <h1 class="experience-h1">Web Developer</h1>
-                <h2 class="experience-h2">Part-time</h2>
+                <h2 class="experience-h2">UFMG Informática Jr. &nbsp;•&nbsp; Part-time</h2>
                 <h3 class="experience-h3">1 year and 1 month &nbsp;•&nbsp; Jul 2020 - Jul 2021</h3>
               </div>
             </div>
@@ -234,7 +353,7 @@
               <img class="experience-entry-img" src="./public/ijunior.jpeg" />
               <div class="experience-desc-div">
                 <h1 class="experience-h1">Trainee</h1>
-                <h2 class="experience-h2">Training</h2>
+                <h2 class="experience-h2">UFMG Informática Jr. &nbsp;•&nbsp; Training</h2>
                 <h3 class="experience-h3">4 months &nbsp;•&nbsp; Apr 2020 - Jul 2020</h3>
               </div>
             </div>
@@ -268,7 +387,7 @@
                 <ul class="education-list">
                   <li>Strong foundation in Mathematics</li>
                   <li>Leadership and communication skills in various teamwork projects</li>
-                  <li>Multiple awards in Science and Math competitions</li>
+                  <li>Awards: Bronze in OBI 2019 and Brazilian Robotics Olympiad; 3rd place in UFV IT Week Programming Marathon</li>
                   <li>Participation in the selection for International Olympiads of Informatics and Astronomy</li>
                   <li>Basics of C++ for competitive programming</li>
                 </ul>
@@ -281,7 +400,7 @@
             <div class="front ufmg">
               <div class="education-info">
                 <h1 class="education-title">Computer Science - UFMG</h1>
-                <h2 class="education-subtitle">Bachelor's degree &nbsp;•&nbsp; 2020 - 2024</h2>
+                <h2 class="education-subtitle">Bachelor's degree &nbsp;•&nbsp; 2020 - 2025</h2>
                 <h3 class="education-h3">Click to learn more</h3>
               </div>
               <!-- front content -->
@@ -300,6 +419,29 @@
             </div>
           </div>
         </div>
+        <div class="flip-container">
+          <div class="flipper">
+            <div class="front ufmg-msc">
+              <div class="education-info">
+                <h1 class="education-title">Computer Science - UFMG</h1>
+                <h2 class="education-subtitle">M.Sc. Candidate &nbsp;•&nbsp; 2026 - 2027</h2>
+                <h3 class="education-h3">Click to learn more</h3>
+              </div>
+              <!-- front content -->
+            </div>
+            <div class="back">
+              <div class="education-back">
+                <h2 class="achievements-title">What I've learned and achieved</h2>
+                <ul class="education-list">
+                  <li>Co-authored SBQS 2026 paper: "An Empirical Evaluation of Large Language Models for Microservices Bad Smell Detection"</li>
+                  <li>Research on LLMs for software architecture analysis and code quality</li>
+                  <li>Intelligent Software Engineering: GenAI, LLMs, and prompt engineering across the SDLC</li>
+                  <li>Empirical Software Engineering: SLRs, case studies, experiments, metrics, and data analysis</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
     <div id="projects" class="section-box">
@@ -309,6 +451,48 @@
       <div class="slideshow-container">
 
         <!-- Full-width images with number and caption text -->
+        <div class="mySlides fade">
+          <div class="project-cnt">
+            <div class="image-cnt">
+              <img class="project-img" src="./public/mashgin-checkout.jpg" alt="Mashgin Self-checkout">
+            </div>
+            <div class="project-info-cnt">
+              <h2 class="project-name">Mashgin Self-checkout</h2>
+              <p>An AI-powered self-checkout platform running across thousands of stores worldwide, composed of multiple distributed full-stack systems. I worked across these systems using Python (RPC/REST), MySQL, and Vue.js, building features and integrations end to end.</p>
+              <p>I built new payment integrations, reducing API requests by up to 2x, along with EBT and split/partial payment support, "round up for charity", and fueling pump integration for Circle K stores.</p>
+              <p>I also automated payment provider migrations for 1,000+ stores, resolved 10,000+ data configuration inconsistencies, built an AI triage system for transaction issues, and maintained on-call reliability with Prometheus, Grafana, and PagerDuty/Slack alerting.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mySlides fade">
+          <div class="project-cnt">
+            <div class="image-cnt video-cnt">
+              <iframe class="project-video shadow" width="560" height="315" src="https://www.youtube.com/embed/K7RS4V-Sn4Q?si=hOnmwN0jxF4ZJhK9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div class="project-info-cnt">
+              <h2 class="project-name">Messier App</h2>
+              <p>My UFMG graduation thesis (2025, advised by Prof. Mário Sérgio Alvim): a mobile virtual sticker album featuring the 110 deep-sky objects of Messier's catalogue, built to make learning astronomy playful.</p>
+              <p><strong>Main features:</strong> email and Google auth (with verification and password reset), daily 5-question astronomy quizzes drawn from past OBA exams, sticker packs across 4 rarity tiers (common, rare, epic, legendary), an interactive album, code-based same-rarity sticker trading, and PT/EN/ES UI support.</p>
+              <p><strong>Methods &amp; procedures:</strong> delivered iteratively via Agile across 4 sprints in 3 TypeScript repositories, for React Native (Expo), React web, and a Node.js/Express REST API with PostgreSQL and Prisma (11 tables). Structured with Clean Architecture, JWT and 30-day rotating refresh tokens, Jest unit/integration tests (~84% line coverage), and GitHub Actions CI.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mySlides fade">
+          <div class="project-cnt">
+            <div class="image-cnt">
+              <img class="project-img shadow" src="./public/apascentar.jpg" alt="Apascentar on Google Play">
+            </div>
+            <div class="project-info-cnt">
+              <h2 class="project-name">Apascentar</h2>
+              <p>Apascentar is an AI-powered mobile app available on Google Play that enables inspiring text and voice conversations, sharing biblical messages, prayers, and spiritual reflections.</p>
+              <p>While working at Valle-AI, I built the mobile screens using React Native and developed the backend, including user authentication, with Node.js and MongoDB.</p>
+              <p>I also integrated OpenAI APIs (ChatGPT, text-to-speech, and speech recognition) and implemented Stripe to support recurring subscriptions.</p>
+            </div>
+          </div>
+        </div>
+
         <div class="mySlides fade">
           <div class="project-cnt">
             <div class="image-cnt">
@@ -402,14 +586,17 @@
         <span class="dot" onclick="currentSlide(3)"></span>
         <span class="dot" onclick="currentSlide(4)"></span>
         <span class="dot" onclick="currentSlide(5)"></span>
+        <span class="dot" onclick="currentSlide(6)"></span>
+        <span class="dot" onclick="currentSlide(7)"></span>
+        <span class="dot" onclick="currentSlide(8)"></span>
       </div>
     </div>
     <div id="skills" class="section-box">
       <h1 class="section-title">Skills</h1>
 
       <div class="skills-cnt">
-        <div class="skill-box" style="background-color: #e31837;">
-          <h3>English</h3>
+        <div class="skill-box" style="background-color: #2f74c0;">
+          <h3>TypeScript</h3>
           <div class="rating-cnt">
             <div class="circle-full"></div>
             <div class="circle-full"></div>
@@ -422,19 +609,36 @@
           </div>
         </div>
 
-        <div class="skill-box" style="background-color: #0c8e45;">
-          <h3>Portuguese</h3>
+        <div class="skill-box" style="background-color: #346c99;">
+          <h3>Python</h3>
           <div class="rating-cnt">
             <div class="circle-full"></div>
             <div class="circle-full"></div>
             <div class="circle-full"></div>
             <div class="circle-full"></div>
-            <div class="circle-full"></div>
+            <div class="circle-half-cnt">
+              <div class="circle-half-full"></div>
+              <div class="circle-half-border"></div>
+            </div>
           </div>
         </div>
 
-        <div class="skill-box" style="background-color: #2f74c0;">
-          <h3>Typescript</h3>
+        <div class="skill-box" style="background-color: #cea80b;">
+          <h3>JavaScript</h3>
+          <div class="rating-cnt">
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-half-cnt">
+              <div class="circle-half-full"></div>
+              <div class="circle-half-border"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-box" style="background-color: #6f42c1;">
+          <h3>Agentic AI</h3>
           <div class="rating-cnt">
             <div class="circle-full"></div>
             <div class="circle-full"></div>
@@ -444,16 +648,24 @@
           </div>
         </div>
 
-        <div class="skill-box" style="background-color: #69b74d;">
-          <h3>Express.js</h3>
+        <div class="skill-box" style="background-color: #10a37f;">
+          <h3>AI / LLMs</h3>
           <div class="rating-cnt">
             <div class="circle-full"></div>
             <div class="circle-full"></div>
             <div class="circle-full"></div>
-            <div class="circle-half-cnt">
-              <div class="circle-half-full"></div>
-              <div class="circle-half-border"></div>
-            </div>
+            <div class="circle-full"></div>
+            <div class="circle-border"></div>
+          </div>
+        </div>
+
+        <div class="skill-box" style="background-color: #2b6cb0;">
+          <h3>System Design</h3>
+          <div class="rating-cnt">
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
             <div class="circle-border"></div>
           </div>
         </div>
@@ -464,16 +676,60 @@
             <div class="circle-full"></div>
             <div class="circle-full"></div>
             <div class="circle-full"></div>
-            <div class="circle-half-cnt">
-              <div class="circle-half-full"></div>
-              <div class="circle-half-border"></div>
-            </div>
+            <div class="circle-full"></div>
             <div class="circle-border"></div>
           </div>
         </div>
 
-        <div class="skill-box" style="background-color: #61dafb;">
+        <div class="skill-box" style="background-color: #0b93b8;">
           <h3>React Native</h3>
+          <div class="rating-cnt">
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-border"></div>
+          </div>
+        </div>
+
+        <div class="skill-box" style="background-color: #359469;">
+          <h3>Vue.js</h3>
+          <div class="rating-cnt">
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-border"></div>
+          </div>
+        </div>
+
+        <div class="skill-box" style="background-color: #3c873a;">
+          <h3>Node.js</h3>
+          <div class="rating-cnt">
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-half-cnt">
+              <div class="circle-half-full"></div>
+              <div class="circle-half-border"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-box" style="background-color: #2f6792;">
+          <h3>SQL</h3>
+          <div class="rating-cnt">
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-border"></div>
+          </div>
+        </div>
+
+        <div class="skill-box" style="background-color: #00684a;">
+          <h3>MongoDB</h3>
           <div class="rating-cnt">
             <div class="circle-full"></div>
             <div class="circle-full"></div>
@@ -482,6 +738,92 @@
               <div class="circle-half-full"></div>
               <div class="circle-half-border"></div>
             </div>
+            <div class="circle-border"></div>
+          </div>
+        </div>
+
+        <div class="skill-box" style="background-color: #e535ab;">
+          <h3>GraphQL</h3>
+          <div class="rating-cnt">
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-half-cnt">
+              <div class="circle-half-full"></div>
+              <div class="circle-half-border"></div>
+            </div>
+            <div class="circle-border"></div>
+          </div>
+        </div>
+
+        <div class="skill-box" style="background-color: #99425b;">
+          <h3>Testing</h3>
+          <div class="rating-cnt">
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-border"></div>
+          </div>
+        </div>
+
+        <div class="skill-box" style="background-color: #e6522c;">
+          <h3>Observability</h3>
+          <div class="rating-cnt">
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-border"></div>
+          </div>
+        </div>
+
+        <div class="skill-box" style="background-color: #e08600;">
+          <h3>AWS</h3>
+          <div class="rating-cnt">
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-half-cnt">
+              <div class="circle-half-full"></div>
+              <div class="circle-half-border"></div>
+            </div>
+            <div class="circle-border"></div>
+            <div class="circle-border"></div>
+          </div>
+        </div>
+
+        <div class="skill-box" style="background-color: #2496ed;">
+          <h3>CI/CD &amp; Docker</h3>
+          <div class="rating-cnt">
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-half-cnt">
+              <div class="circle-half-full"></div>
+              <div class="circle-half-border"></div>
+            </div>
+            <div class="circle-border"></div>
+          </div>
+        </div>
+
+        <div class="skill-box" style="background-color: #b07219;">
+          <h3>Java</h3>
+          <div class="rating-cnt">
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-border"></div>
+            <div class="circle-border"></div>
+          </div>
+        </div>
+
+        <div class="skill-box" style="background-color: #7f52ff;">
+          <h3>Kotlin</h3>
+          <div class="rating-cnt">
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-border"></div>
             <div class="circle-border"></div>
           </div>
         </div>
@@ -500,134 +842,45 @@
           </div>
         </div>
 
-        <div class="skill-box" style="background-color: #346c99;">
-          <h3>Python</h3>
-          <div class="rating-cnt">
-            <div class="circle-full"></div>
-            <div class="circle-full"></div>
-            <div class="circle-full"></div>
-            <div class="circle-border"></div>
-            <div class="circle-border"></div>
-          </div>
-        </div>
-
-        <div class="skill-box" style="background-color: #f16529;">
-          <h3>HTML</h3>
-          <div class="rating-cnt">
-            <div class="circle-full"></div>
-            <div class="circle-full"></div>
-            <div class="circle-full"></div>
-            <div class="circle-border"></div>
-            <div class="circle-border"></div>
-          </div>
-        </div>
-
-        <div class="skill-box" style="background-color: #35abdf;">
-          <h3>CSS</h3>
-          <div class="rating-cnt">
-            <div class="circle-full"></div>
-            <div class="circle-full"></div>
-            <div class="circle-full"></div>
-            <div class="circle-border"></div>
-            <div class="circle-border"></div>
-          </div>
-        </div>
-
-        <div class="skill-box" style="background-color: #cea80b;">
-          <h3>Javascript</h3>
-          <div class="rating-cnt">
-            <div class="circle-full"></div>
-            <div class="circle-full"></div>
-            <div class="circle-full"></div>
-            <div class="circle-half-cnt">
-              <div class="circle-half-full"></div>
-              <div class="circle-half-border"></div>
-            </div>
-            <div class="circle-border"></div>
-          </div>
-        </div>
-
-        <div class="skill-box" style="background-color: #2f6792;">
-          <h3>SQL</h3>
-          <div class="rating-cnt">
-            <div class="circle-full"></div>
-            <div class="circle-full"></div>
-            <div class="circle-full"></div>
-            <div class="circle-border"></div>
-            <div class="circle-border"></div>
-          </div>
-        </div>
-
-        <div class="skill-box" style="background-color: #e535ab;">
-          <h3>GraphQL</h3>
-          <div class="rating-cnt">
-            <div class="circle-full"></div>
-            <div class="circle-full"></div>
-            <div class="circle-full"></div>
-            <div class="circle-border"></div>
-            <div class="circle-border"></div>
-          </div>
-        </div>
-
-        <div class="skill-box" style="background-color: #ff9900;">
-          <h3>AWS</h3>
-          <div class="rating-cnt">
-            <div class="circle-full"></div>
-            <div class="circle-half-cnt">
-              <div class="circle-half-full"></div>
-              <div class="circle-half-border"></div>
-            </div>
-            <div class="circle-border"></div>
-            <div class="circle-border"></div>
-            <div class="circle-border"></div>
-          </div>
-        </div>
-
-        <div class="skill-box" style="background-color: #e31837;">
-          <h3>Mathematics</h3>
-          <div class="rating-cnt">
-            <div class="circle-full"></div>
-            <div class="circle-full"></div>
-            <div class="circle-full"></div>
-            <div class="circle-full"></div>
-            <div class="circle-border"></div>
-          </div>
-        </div>
-
         <div class="skill-box" style="background-color: #5d9dc1;">
           <h3>Algorithms</h3>
           <div class="rating-cnt">
             <div class="circle-full"></div>
             <div class="circle-full"></div>
             <div class="circle-full"></div>
-            <div class="circle-half-cnt">
-              <div class="circle-half-full"></div>
-              <div class="circle-half-border"></div>
-            </div>
+            <div class="circle-full"></div>
             <div class="circle-border"></div>
           </div>
         </div>
 
-        <div class="skill-box" style="background-color: #b4a182;">
-          <h3>Data Structures</h3>
+        <div class="skill-box" style="background-color: #e31837;">
+          <h3>English</h3>
           <div class="rating-cnt">
             <div class="circle-full"></div>
             <div class="circle-full"></div>
             <div class="circle-full"></div>
-            <div class="circle-half-cnt">
-              <div class="circle-half-full"></div>
-              <div class="circle-half-border"></div>
-            </div>
-            <div class="circle-border"></div>
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
           </div>
         </div>
 
-        <div class="skill-box" style="background-color: #65c0c6;">
-          <h3>Communication</h3>
+        <div class="skill-box" style="background-color: #0c8e45;">
+          <h3>Portuguese</h3>
           <div class="rating-cnt">
             <div class="circle-full"></div>
             <div class="circle-full"></div>
             <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+          </div>
+        </div>
+
+        <div class="skill-box" style="background-color: #bc002d;">
+          <h3>Japanese</h3>
+          <div class="rating-cnt">
+            <div class="circle-full"></div>
+            <div class="circle-full"></div>
+            <div class="circle-border"></div>
             <div class="circle-border"></div>
             <div class="circle-border"></div>
           </div>

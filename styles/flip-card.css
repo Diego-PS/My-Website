@@ -49,6 +49,11 @@
   background-size: cover;
 }
 
+.ufmg-msc {
+  background: url("../public/ufmg-msc.jpg") center center no-repeat;
+  background-size: cover;
+}
+
 .education-info {
   position: relative;
   display: flex;
@@ -96,6 +101,7 @@
   font-size: 15pt;
   font-weight: 400;
   color: white;
+  margin: 0.4rem 0;
 }
 
 .education-list {
@@ -115,12 +121,23 @@
   display: flex;
   width: 100%;
   flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 1.5rem;
+}
+
+.education-div .flip-container {
+  flex: 0 1 calc(50% - 0.75rem);
 }
 
 @media only screen and (max-width: 1000px) {
   .education-div {
     flex-direction: column;
+    flex-wrap: nowrap;
+  }
+
+  .education-div .flip-container {
+    flex: none;
   }
 
   .flip-container, .front, .back {
