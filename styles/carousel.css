@@ -32,7 +32,7 @@
   transition: 0.6s ease;
   border-radius: 50%;
   user-select: none;
-  background-color: cadetblue;
+  background-color: #2c6e73;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -48,7 +48,7 @@
 
 /* On hover, add a black background color with a little bit see-through */
 .prev:hover, .next:hover {
-  background-color: rgba(0,0,0,0.8);
+  background-color: #1f5155;
 }
 
 /* Caption text */
@@ -117,6 +117,7 @@
 .project-img {
   max-width: 30rem;
   max-height: 20rem;
+  border-radius: 0.5rem;
 }
 
 .project-name {
@@ -223,7 +224,7 @@
     transition: 0.6s ease;
     border-radius: 50%;
     user-select: none;
-    background-color: cadetblue;
+    background-color: #2c6e73;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -263,7 +264,7 @@
   }
 
   .prev:hover, .next:hover {
-    background-color: cadetblue;
+    background-color: #2c6e73;
   }
 
   .prev:active, .next:active {

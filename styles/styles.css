@@ -11,10 +11,11 @@ a {
 p {
   font-family: "Sora", sans-serif;
   font-size: 11pt;
+  line-height: 1.65;
   width: 100%;
-  text-align: justify;
+  text-align: left;
   margin: 0;
-  color: #505050;
+  color: #475569;
 }
 
 .p-cnt {
@@ -55,6 +56,7 @@ body {
   height: 100vh;
   height: 100dvh;
   position: absolute;
+  background-color: #dce4ec;
   background-image: url("../public/background.png");
   background-size: cover;
   z-index: -2;
@@ -65,8 +67,8 @@ body {
   height: 100vh;
   height: 100dvh;
   position: absolute;
-  background-color: white;
-  opacity: 0.5;
+  background-color: #cbd5e1;
+  opacity: 0.55;
   background-size: cover;
   z-index: -1;
 }
@@ -77,8 +79,9 @@ body {
   align-items: center;
   flex-direction: column;
   width: 56rem;
-  box-shadow: 0 0 20px rgba(50, 50, 50, 0.4);
-  border-radius: 1.2rem;
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.16);
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  border-radius: 1rem;
 }
 
 .main-banner {
@@ -87,9 +90,9 @@ body {
   flex-direction: row;
   justify-content: center;
   align-items: center;
-  background-color: rgba(255, 255, 255, 0.8);
-  border-radius: 1.2rem 1.2rem 0 0;
-  gap: 1rem;
+  background-color: rgba(255, 255, 255, 0.92);
+  border-radius: 1rem 1rem 0 0;
+  gap: 1.5rem;
 }
 
 .profile-pic {
@@ -104,15 +107,16 @@ body {
 
 .name-text {
   font-size: 50pt;
-  color:cadetblue;
+  color: #1e293b;
   margin: 0;
   font-weight: 600;
+  letter-spacing: -0.02em;
 }
 
 .profession-text {
-  font-size: 20pt;
+  font-size: 19pt;
   font-weight: 500;
-  color:#505050;
+  color: #2c6e73;
   margin: 0;
 }
 
@@ -125,8 +129,8 @@ body {
   width: fit-content;
   flex-direction: row;
   justify-content: space-between;
-  background-color: cadetblue;
-  border-radius: 0 0 1.2rem 1.2rem;
+  background-color: #2c6e73;
+  border-radius: 0 0 1rem 1rem;
   padding: 0 1rem;
   width: 56rem;
 }
@@ -173,20 +177,21 @@ body {
   width: 56rem;
   display: flex;
   background-color: white;
-  border-radius: 1.2rem;
+  border-radius: 1rem;
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  box-shadow: 0 0 20px rgba(50, 50, 50, 0.4);
-  padding: 2rem;
-  /* border: solid cadetblue 2px */
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.16);
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  padding: 2.25rem;
 }
 
 .section-title {
   margin-top: 0;
-  margin-bottom: 2rem;
+  margin-bottom: 1.75rem;
   font-weight: 600;
-  color: #505050;
+  color: #1e293b;
+  letter-spacing: -0.01em;
 }
 
 .column-div {
@@ -201,76 +206,58 @@ body {
   gap: 1.5rem;
 }
 
-.skills-cnt {
+.skills-grid {
   display: grid;
-  grid-template-columns: auto auto auto;
+  grid-template-columns: repeat(2, 1fr);
   width: 100%;
-  row-gap: 0.5rem;
-  column-gap: 0.5rem;
+  gap: 1.25rem;
 }
 
-.skill-box {
+.skill-group {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  padding: 1.15rem 1.25rem;
   display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
-  border-radius: 2rem;
-  width: 17rem;
-  height: 2.5rem;
-  color: white;
+  flex-direction: column;
+  gap: 0.75rem;
 }
 
-.skill-box h3 {
-  font-size: 13pt;
-  margin-left: 0.7rem;
-  font-weight: 500;
+.skill-group-full {
+  grid-column: 1 / -1;
 }
 
-.rating-cnt {
-  display: flex;
-  flex-direction: row;
-  gap: 0.2rem;
-  align-items: center;
-  margin-right: 0.7rem;
-}
-
-.circle-full {
-  width: 1rem;
-  height: 1rem;
-  background-color: white;
-  border: solid 2px white;
-  border-radius: 50%;
-}
-
-.circle-border {
-  width: 1rem;
-  height: 1rem;
-  background-color: transparent;
-  border: solid 2px white;
-  border-radius: 50%;
-}
-
-.circle-half-cnt {
-  display: flex;
-  flex-direction: row;
+.skill-group-title {
+  font-size: 9.5pt;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #2c6e73;
   margin: 0;
-  gap: 0;
 }
 
-.circle-half-full {
-  width: 0.5rem;
-  height: 1rem;
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skill-tag {
+  font-family: "Sora", sans-serif;
+  font-size: 10pt;
+  font-weight: 500;
+  color: #1e293b;
   background-color: white;
-  border-radius: 0.5rem 0 0 0.5rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.45rem;
+  padding: 0.35rem 0.75rem;
+  cursor: default;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 
-.circle-half-border {
-  width: 0.5rem;
-  height: 1rem;
-  background-color: transparent;
-  border: solid 2px white;
-  border-left: 0;
-  border-radius: 0 0.5rem 0.5rem 0;
+.skill-tag:hover {
+  border-color: #2c6e73;
+  background-color: #edf5f6;
 }
 
 .contact-form {
@@ -286,21 +273,23 @@ body {
 
 .contact-input {
   display: block;
-  width: 25rem; /* Increased width */
+  width: 25rem;
   border-radius: 0.5rem;
-  border: none;
-  padding: 1rem;
-  height: 3rem; /* Decreased height for a more typical input field size */
+  border: 1px solid #cbd5e1;
+  padding: 0.75rem 1rem;
+  height: 3rem;
   font-family: "Sora", sans-serif;
-  font-size: 12pt;
+  font-size: 11pt;
+  color: #1e293b;
+  background-color: #f8fafc;
+  outline: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 
-.contact-input:focus {
-  border: none;
-}
-
-.contact-input:active {
-  border: none;
+.contact-input:focus,
+textarea:focus {
+  border-color: #2c6e73;
+  background-color: white;
 }
 
 .form-section {
@@ -313,27 +302,32 @@ textarea {
   width: 100%;
   height: 15rem;
   border-radius: 0.5rem;
-  border: none;
-  padding: 1rem;
-  font-size: 12pt;
+  border: 1px solid #cbd5e1;
+  padding: 0.75rem 1rem;
+  font-size: 11pt;
   font-family: "Sora", sans-serif;
+  color: #1e293b;
+  background-color: #f8fafc;
+  outline: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 
 button {
   width: 8rem;
-  height: 3rem;
-  background-color: cadetblue;
-  font-size: 15pt;
+  height: 2.75rem;
+  background-color: #2c6e73;
+  font-size: 12pt;
   font-weight: 500;
   font-family: "Sora", sans-serif;
   color: white;
   border: none;
-  border-radius: 4rem;
+  border-radius: 0.5rem;
   cursor: pointer;
+  transition: background-color 0.2s ease;
 }
 
 button:hover {
-  background-color: rgb(41, 106, 107);
+  background-color: #1f5155;
 }
 
 .button-cnt {
@@ -349,11 +343,12 @@ button:hover {
 }
 
 .bio-btn {
-  margin-top: 2rem;
-  width: 10rem;
-  height: 2rem;
-  font-size: 13pt;
-  font-weight: 400;
+  margin-top: 1.5rem;
+  width: auto;
+  padding: 0 1.25rem;
+  height: 2.3rem;
+  font-size: 10.5pt;
+  font-weight: 500;
 }
 
 @media only screen and (max-width: 1000px) {
@@ -367,75 +362,27 @@ button:hover {
     font-size: 20pt;
   }
 
-  .skills-cnt {
-    display: grid;
-    grid-template-columns: auto auto;
-    width: 100%;
-    row-gap: 1rem;
-    column-gap: 0.5rem;
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
   }
 
-  .skill-box {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    border-radius: 2.5rem;
-    width: 26rem;
-    height: 5rem;
-    color: white;
+  .skill-group {
+    padding: 1.75rem;
+    gap: 1rem;
   }
-  
-  .skill-box h3 {
+
+  .skill-group-title {
+    font-size: 18pt;
+  }
+
+  .skill-tags {
+    gap: 0.8rem;
+  }
+
+  .skill-tag {
     font-size: 19pt;
-    margin-left: 2rem;
-    font-weight: 500;
-    max-width: 13rem;
-  }
-
-  .rating-cnt {
-    display: flex;
-    flex-direction: row;
-    margin-right: 1.5rem;
-  }
-  
-  .circle-full {
-    width: 1.5rem;
-    height: 1.5rem;
-    background-color: white;
-    border: solid 2px white;
-    border-radius: 50%;
-  }
-  
-  .circle-border {
-    width: 1.5rem;
-    height: 1.5rem;
-    background-color: transparent;
-    border: solid 2px white;
-    border-radius: 50%;
-  }
-  
-  .circle-half-cnt {
-    display: flex;
-    flex-direction: row;
-    margin: 0;
-    gap: 0;
-  }
-  
-  .circle-half-full {
-    width: 0.75rem;
-    height: 1.5rem;
-    background-color: white;
-    border-radius: 0.75rem 0 0 0.75rem;
-  }
-  
-  .circle-half-border {
-    width: 0.75rem;
-    height: 1.5rem;
-    background-color: transparent;
-    border: solid 2px white;
-    border-left: 0;
-    border-radius: 0 0.75rem 0.75rem 0;
+    padding: 0.6rem 1.2rem;
   }
 
   .contact-form {
@@ -488,18 +435,18 @@ button:hover {
   button {
     width: 15rem;
     height: 5rem;
-    background-color: cadetblue;
+    background-color: #2c6e73;
     font-size: 25pt;
     font-weight: 500;
     font-family: "Sora", sans-serif;
     color: white;
     border: none;
-    border-radius: 4rem;
+    border-radius: 0.8rem;
     cursor: pointer;
   }
   
   button:hover {
-    background-color: rgb(41, 106, 107);
+    background-color: #1f5155;
   }
 
   .bio-btn {
@@ -526,7 +473,7 @@ button:hover {
 
   .name-text {
     font-size: 80pt;
-    color:cadetblue;
+    color: #1e293b;
     margin: 0;
     margin-top: 2rem;
     font-weight: 600;
@@ -536,7 +483,7 @@ button:hover {
   .profession-text {
     font-size: 35pt;
     font-weight: 500;
-    color:#505050;
+    color: #2c6e73;
     margin: 0;
     text-align: center;
   }
@@ -564,8 +511,8 @@ button:hover {
     width: fit-content;
     flex-direction: column;
     justify-content: space-between;
-    background-color: cadetblue;
-    border-radius: 0 0 1.2rem 1.2rem;
+    background-color: #2c6e73;
+    border-radius: 0 0 1rem 1rem;
     width: 56rem;
     height: fit-content;
     align-items: center;
